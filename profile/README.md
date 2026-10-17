@@ -35,7 +35,7 @@ Le principe est simple : maîtriser ses outils plutôt que les subir. Tout est d
 ## Contact
 
 - Site : [lucasvieira.fr](https://lucasvieira.fr)
-- E-mail : [contact@lucasvieira.fr](mailto:support@lucasvieira.fr)
+- E-mail : [hello@lucasvieira.fr](mailto:hello@lucasvieira.fr)
 
 <br/>
 
